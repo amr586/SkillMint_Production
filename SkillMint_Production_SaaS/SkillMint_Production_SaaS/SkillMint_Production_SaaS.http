@@ -1,0 +1,6 @@
+@SkillMint_Production_SaaS_HostAddress = http://localhost:5001
+
+GET {{SkillMint_Production_SaaS_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
